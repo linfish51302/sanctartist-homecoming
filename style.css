@@ -130,3 +130,73 @@ body {
     font-weight: bold;
     animation: goldBreathe 3s ease-in-out infinite;
 }
+/* --- 底部三鍵質感導覽列 --- */
+.nav-footer {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    border-top: 1px solid rgba(212, 175, 55, 0.25);
+    margin-top: 55px;
+    padding-top: 28px;
+    gap: 12px;
+}
+
+/* 中間「返回目錄」專屬低調奢華按鈕 */
+.toc-center-btn {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    gap: 6px;
+    padding: 8px 18px;
+    font-size: 0.8rem;
+    letter-spacing: 0.18em;
+    color: rgba(212, 175, 55, 0.85);
+    background: rgba(212, 175, 55, 0.06);
+    border: 1px solid rgba(212, 175, 55, 0.35);
+    border-radius: 999px; /* 膠囊形狀，跟左右方正按鈕區隔出層次 */
+    text-decoration: none;
+    transition: all 0.3s ease;
+    white-space: nowrap;
+}
+
+.toc-center-btn:hover {
+    color: #fff;
+    background: rgba(212, 175, 55, 0.2);
+    border-color: rgba(212, 175, 55, 0.85);
+    box-shadow: 0 0 15px rgba(212, 175, 55, 0.3);
+    transform: translateY(-1px);
+}
+
+/* --- 極低調、不搶戲的版權聲明 --- */
+.chapter-copyright {
+    margin-top: 32px;
+    padding-top: 16px;
+    border-top: 1px solid rgba(255, 255, 255, 0.04);
+    text-align: center;
+    font-size: 0.7rem;
+    line-height: 1.6;
+    letter-spacing: 0.08em;
+    color: rgba(216, 206, 188, 0.35); /* 極低調半透明，不干擾閱讀 */
+    transition: color 0.3s ease;
+    user-select: none;
+}
+
+.chapter-copyright:hover {
+    color: rgba(212, 175, 55, 0.7); /* 滑鼠靠近時才微微浮現金色 */
+}
+
+/* 手機版微調：避免三個按鈕太擠 */
+@media (max-width: 480px) {
+    .nav-footer {
+        gap: 6px;
+    }
+    .nav-footer .magical-btn {
+        padding: 8px 12px !important;
+        font-size: 0.78rem !important;
+    }
+    .toc-center-btn {
+        padding: 7px 12px;
+        font-size: 0.75rem;
+        letter-spacing: 0.1em;
+    }
+}
